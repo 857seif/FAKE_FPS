@@ -1,6 +1,6 @@
 # Fake FPS
 
-#Moved to Codeberg: https://codeberg.org/857seif/FAKE_FPS
+# Moved to Codeberg: https://codeberg.org/857seif/FAKE_FPS
 This repo is now a read-only mirror. New commits, releases and issues are on Codeberg.
 
 > *"They spend thousands on GPUs to chase a number on a screen. You don't have to."*
